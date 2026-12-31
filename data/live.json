@@ -1,5 +1,40 @@
 [
   {
+    "date": "2027.03.30 (Tue)",
+    "title": "DRAFT FES 2027 SPRING in TOKYO",
+    "venue": "下北沢複数会場",
+    "images": [
+      "images/live-20270330-main.webp",
+      "images/live-20270330-artists.webp"
+    ],
+    "artistsLabel": "第1弾出演アーティスト in TOKYO",
+    "artists": [
+      "メトロワ",
+      "ベターユース",
+      "The Docci",
+      "Mitei",
+      "アイオモイ",
+      "kalmia",
+      "LATERE",
+      "NOTICA",
+      "ONEDA！",
+      "unhope",
+      "ミッドナイトシープ",
+      "藻掻く",
+      "アメリカンヴィンテージガール",
+      "あるぱかザウルす",
+      "3sumi",
+      "シャロームハウス",
+      "祝二月",
+      "タナトス",
+      "春が咲くまで眠らせて",
+      "三節棍"
+    ],
+    "price": "一般 3,000円 / 学割 1,500円（各+1drink）",
+    "url": "https://livepocket.jp/t/draftfes",
+    "ticketLabel": "チケットはこちらから（LivePocket）"
+  },
+  {
     "date": "2026.10.15",
     "title": "SOUND FLASH-Vol.18",
     "venue": "府中 Flight",
